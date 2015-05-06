@@ -9,7 +9,9 @@ The method comes as following which where msSecond has now been defined by
 >             Timer(double tempSeconds){
 >		msSeconds = tempSeconds * 1000; //Initializing the time value of the timer
 
-Then comes the void, which has the function called startTime. It gets the System.currenTimeMillis
+Then comes the void, which has the function called startTime, it is declared with the 
 
 void start(){
 		startTime = System.currentTimeMillis(); //Storing the start time
+
+Next we have a boolean method with a condition, which basically asks if 
