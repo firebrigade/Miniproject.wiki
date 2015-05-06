@@ -1,5 +1,7 @@
 Welcome to the Tetris wiki!
 
+![Screenshot from the game](http://s24.postimg.org/glicm4vbp/Screen_Shot_2015_05_06_at_12_27_37_1.png)
+
 This tetris game was created with Eclipse and Slick 2D library.
 
 Description of the game:
