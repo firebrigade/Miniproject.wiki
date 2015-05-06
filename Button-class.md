@@ -4,6 +4,7 @@ The button class is responsible for displaying and gathering inputs from the mai
 
 `	public Input input = new Input(480); //Gets input from the user
 	int sizeX = 200;
+
 	int sizeY = 50;
 	int posX = 240;
 	int posY;
