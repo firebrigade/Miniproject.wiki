@@ -1,1 +1,4 @@
 The timer class 
+In the timer class we have two variables of double data type. These are as following : 
+`double msSeconds; //The duration of the timer in milliseconds`
+	`double startTime; //The time when the timer was started`
