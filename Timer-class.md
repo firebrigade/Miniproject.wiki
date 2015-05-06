@@ -9,7 +9,7 @@ The method comes as following which where msSecond has now been defined by
 >             Timer(double tempSeconds){
 >		msSeconds = tempSeconds * 1000; //Initializing the time value of the timer
 
-Then comes the void, which has the function called startTime, it is declared with the a System method
+Then comes the void, which has the function called startTime, it is declared with the a System method, and it returns the current time in millis
 
 void start(){
 		startTime = System.currentTimeMillis(); //Storing the start time
