@@ -1,6 +1,6 @@
 Button class 
 
-Button class is first described with declaring variable such as. Firstly it is the size of the button, and then position of the button. We have added three different colours. Made two boolean variables as seen below. They are pr default declared "true" and "false".
+The button class is responsible for displaying and gathering inputs from the main menu buttons. When calling the button class, it will require the position of the button and the label of it, to create a button object. The most important method in the button class is the isClicked() method, because that will check the input from the user and return a true value if a certain button is pressed (therefore it can also trigger a corresponding action). Button class is first described with declaring variable such as. Firstly it is the size of the button, and then position of the button. We have added three different colours for the three possible status of the button (normal, selected, inactive). Made two boolean variables as seen below. They are pr default declared "true" and "false".
 
 public Input input = new Input(480); //Gets input from the user
 	int sizeX = 200;
@@ -24,4 +24,10 @@ Here we experience one of the conditions changing (isSelected = true), if the ar
 else if(selectable == true && isSelected == true){
 				g.setColor(buttonColor2); 
 
+Again here we see the same change as above. If 
+else if(selectable == false){
+				g.setColor(buttonColor3);
 
+boolean isClicked(){
+		if(isSelected == true && selectable == true && input.isKeyDown(Input.KEY_ENTER)){
+			return true;
