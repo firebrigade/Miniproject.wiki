@@ -24,10 +24,11 @@ Here we experience one of the conditions changing (isSelected = true), if the ar
 else if(selectable == true && isSelected == true){
 				g.setColor(buttonColor2); 
 
-Again here we see the same change as above. If 
+Again here we see the same change as above. 
 else if(selectable == false){
 				g.setColor(buttonColor3);
 
+This is how our method looks like, which is the most important for now. What it implies is that if the conditions within the method is true, then an action is executed. The condition also implies that the user has to press down the "Enter" key, for the action to be executed. 
 boolean isClicked(){
 		if(isSelected == true && selectable == true && input.isKeyDown(Input.KEY_ENTER)){
 			return true;
