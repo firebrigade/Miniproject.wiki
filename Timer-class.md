@@ -16,8 +16,8 @@ void start(){
 
 Next we have a boolean method with a condition, which basically asks if the condition is being fulfilled, if the startTime and msSeconds are less than or equal to System.currentTimeMillis, then the timer has finished.
  
->boolean triggering(){
->		if(startTime+msSeconds <= System.currentTimeMillis()){ //If the current time equals the duration >plus the start time, then the timer has finished
+>               boolean triggering(){
+>		if(startTime+msSeconds <= System.currentTimeMillis()){ //If the current time equals the duration >                plus the start time, then the timer has finished
 >			return true;
 >		}
 >		else{
