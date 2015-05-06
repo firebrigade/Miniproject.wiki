@@ -4,5 +4,6 @@ In the timer class we have two variables of double data type. These are as follo
 >       double msSeconds; //The duration of the timer in milliseconds
 > 	double startTime; //The time when the timer was started
 
-The method comes as following which 
-
+The method comes as following which where msSecond has now been defined by 
+>             Timer(double tempSeconds){
+>		msSeconds = tempSeconds * 1000; //Initializing the time value of the timer
