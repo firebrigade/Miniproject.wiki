@@ -1,0 +1,1 @@
+The main class of the game is named SimpleSlickGame.
