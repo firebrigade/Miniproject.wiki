@@ -14,7 +14,8 @@ Then comes the void, which has the function called startTime, it is declared wit
 void start(){
 		startTime = System.currentTimeMillis(); //Storing the start time
 
-Next we have a boolean method with a condition, which basically asks if the conditions are being fulfilled, and if so, 
+Next we have a boolean method with a condition, which basically asks if the condition is being fulfilled, if the startTime and msSeconds are less than or equal to System.currentTimeMillis, then the timer has finished.
+ 
 >boolean triggering(){
 >		if(startTime+msSeconds <= System.currentTimeMillis()){ //If the current time equals the duration >plus the start time, then the timer has finished
 >			return true;
