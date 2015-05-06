@@ -5,5 +5,11 @@ In the timer class we have two variables of double data type. These are as follo
 > 	double startTime; //The time when the timer was started
 
 The method comes as following which where msSecond has now been defined by 
+
 >             Timer(double tempSeconds){
 >		msSeconds = tempSeconds * 1000; //Initializing the time value of the timer
+
+Then comes the void, which has the function called startTime. It gets the System.currenTimeMillis
+
+void start(){
+		startTime = System.currentTimeMillis(); //Storing the start time
