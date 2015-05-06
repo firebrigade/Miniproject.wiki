@@ -22,3 +22,8 @@ Next we have a boolean method with a condition, which basically asks if the cond
 >		}
 >		else{
 >			return false;
+
+This increases the time when dropping blocks, the more rows, the faster it gets when a row has completed.
+
+void changeTimerTime(double tempSeconds){ //Changing the timer's duration (used when dropping the block)
+		msSeconds = tempSeconds * 1000;
