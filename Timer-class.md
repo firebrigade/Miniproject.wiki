@@ -28,6 +28,9 @@ This increases the time when dropping blocks - makes the timer go faster
 void changeTimerTime(double tempSeconds){ //Changing the timer's duration (used when dropping the block)
 		msSeconds = tempSeconds * 1000;
 
+This puts the game on pause. 
 
+	void pause(){
+		msSeconds += 100;
 
 
